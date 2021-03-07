@@ -1,0 +1,43 @@
+À{{#css:Main Page/stylesheet.css}}{{#seo:description={{int:description}}}}__NOTOC____NOEDITSECTION__
+<!-- banner -->
+<div class="mp-panel mp-topbanner">
+<div class="mp-topbanner-left" style="text-align:center">
+<div style="font-size:1.6em">Welcome to the wiki,</div><div style="font-size:94%"> <br>[[Special:Statistics|{{NUMBEROFARTICLES}}]] articles in English.</div>
+</div>
+<div class="mp-topbanner-right" style="display:flex; flex-flow:row wrap; max-width:400px; width:100%; justify-content:space-between; font-size:94%; float:right">
+<div>
+* [[Portal:Art|Arts]]
+* [[Portal:People|Biography]]
+* [[Portal:Music|Music]]
+</div>
+<div>
+* [[Portal:History|History]]
+* [[Portal:Politics|Politics]]
+* [[Portal:Science|Science]]
+</div>
+<div>
+* [[Portal:Society|Society]]
+* [[Portal:Television|Television]]
+* '''[[Portal:Portals|All portals]]'''
+</div>
+</div>
+</div>
+<!-- main two columns -->
+<div class="mp-row">
+<div class="mp-panel mp-green">
+<h2>From today's featured article</h2>
+<div class="mp-content">{{Featuredarticle}}
+</div>
+</div>
+</div>
+<div class="mp-panel mp-blue">
+</div>
+<!-- potd -->
+<div class="mp-panel mp-purple">
+<h2>Picture of the day</h2>
+<div class="mp-content">{{FI}}</div>
+</div>
+<!-- other -->
+<div class="mp-panel" style="background-color:#fff">
+</div>
+{{Main Page interwikis}}
